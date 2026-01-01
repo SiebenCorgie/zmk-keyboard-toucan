@@ -12,6 +12,8 @@ manifest:
       url-base: https://github.com/t-ogura
     - name: geeksville
       url-base: https://github.com/geeksville
+    - name: prospector
+      url-base: https://github.com/t-ogura
   projects:
     - name: zmk
       remote: zmkfirmware
